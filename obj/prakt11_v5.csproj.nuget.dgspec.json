@@ -51,6 +51,16 @@
         "net10.0-windows": {
           "framework": "net10.0-windows7.0",
           "targetAlias": "net10.0-windows",
+          "dependencies": {
+            "MaterialDesignColors": {
+              "target": "Package",
+              "version": "[5.4.1-ci1521, )"
+            },
+            "MaterialDesignThemes": {
+              "target": "Package",
+              "version": "[5.4.1-ci1521, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

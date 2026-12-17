@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\st310-05\\Desktop\\prakt11_v5\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D11BC65B-BDA2-4F35-875F-E476EA511A6B}|prakt11_v5.csproj|c:\\users\\st310-05\\desktop\\prakt11_v5\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D11BC65B-BDA2-4F35-875F-E476EA511A6B}|prakt11_v5.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{B8CB035E-1631-6BA5-915A-25C566B20CA8}|prakt11_v5.csproj|c:\\users\\st310-05\\desktop\\prakt11_v5\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B8CB035E-1631-6BA5-915A-25C566B20CA8}|prakt11_v5.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D11BC65B-BDA2-4F35-875F-E476EA511A6B}|prakt11_v5.csproj|c:\\users\\st310-05\\desktop\\prakt11_v5\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D11BC65B-BDA2-4F35-875F-E476EA511A6B}|prakt11_v5.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B8CB035E-1631-6BA5-915A-25C566B20CA8}|prakt11_v5.csproj|c:\\users\\st310-05\\desktop\\prakt11_v5\\models\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8CB035E-1631-6BA5-915A-25C566B20CA8}|prakt11_v5.csproj|solutionrelative:models\\material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8CB035E-1631-6BA5-915A-25C566B20CA8}|prakt11_v5.csproj|c:\\users\\st310-05\\desktop\\prakt11_v5\\models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8CB035E-1631-6BA5-915A-25C566B20CA8}|prakt11_v5.csproj|solutionrelative:models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8CB035E-1631-6BA5-915A-25C566B20CA8}|prakt11_v5.csproj|c:\\users\\st310-05\\desktop\\prakt11_v5\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8CB035E-1631-6BA5-915A-25C566B20CA8}|prakt11_v5.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,8 +26,36 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Material.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_v5\\Models\\Material.cs",
+              "RelativeDocumentMoniker": "Models\\Material.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_v5\\Models\\Material.cs",
+              "RelativeToolTip": "Models\\Material.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T06:34:21.075Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Equipment.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_v5\\Models\\Equipment.cs",
+              "RelativeDocumentMoniker": "Models\\Equipment.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_v5\\Models\\Equipment.cs",
+              "RelativeToolTip": "Models\\Equipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T06:34:13.223Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -35,13 +71,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_v5\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
               "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_v5\\MainWindow.xaml.cs",
               "RelativeToolTip": "MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-17T05:57:04.708Z",
               "EditorCaption": "",
