@@ -1,0 +1,47 @@
+﻿<Window x:Class="prakt11.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:prakt11"
+        mc:Ignorable="d"
+        Title="Смета проекта" Height="500" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="320"/>
+        </Grid.ColumnDefinitions>
+
+        <TreeView x:Name="tvEstimate" Grid.Column="0" Margin="8" SelectedItemChanged="SelectionChanged"/>
+
+        <StackPanel Grid.Column="1" Margin="8">
+            <TextBlock Text="Новая группа / позиция"/>
+            <TextBox x:Name="txtName" Margin="0,2,0,8"/>
+
+            <Grid Margin="0,0,0,8">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <StackPanel Grid.Column="0" Margin="0,0,4,0">
+                    <TextBlock Text="Количество"/>
+                    <TextBox x:Name="txtQuantity"/>
+                </StackPanel>
+                <StackPanel Grid.Column="1" Margin="4,0,0,0">
+                    <TextBlock Text="Цена"/>
+                    <TextBox x:Name="txtPrice"/>
+                </StackPanel>
+            </Grid>
+
+            <Button Content="Добавить группу" Click="AddGroup" Margin="0,0,0,6"/>
+            <Button Content="Добавить позицию" Click="AddItem" Margin="0,0,0,12"/>
+
+            <CheckBox x:Name="chkMarkup" Content="Начислять накладные расходы" Margin="0,0,0,6" Checked="MarkupChanged" Unchecked="MarkupChanged"/>
+            <TextBlock Text="Процент надбавки"/>
+            <TextBox x:Name="txtPercent" Text="10" Margin="0,2,0,12"/>
+
+            <TextBlock x:Name="txtTotal" Text="Итого: 0" FontSize="16" FontWeight="Bold"/>
+            <TextBlock x:Name="txtStatus" Text="Готов" Margin="0,12,0,0"/>
+        </StackPanel>
+    </Grid>
+</Window>
