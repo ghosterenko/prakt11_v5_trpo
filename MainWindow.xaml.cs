@@ -6,21 +6,21 @@ namespace prakt11
 {
     public partial class MainWindow : Window
     {
-        EstimateFacade facade = new EstimateFacade();
+        EstimateService est = new EstimateService();
         ICostItem target;
 
         public MainWindow()
         {
             InitializeComponent();
             txtPercent.TextChanged += MarkupChanged;
-            target = facade.Root;
+            target = est.Root;
             UpdateTree();
         }
 
         void UpdateTree()
         {
             tvEstimate.Items.Clear();
-            TreeViewItem rootNode = MakeNode(facade.Root);
+            TreeViewItem rootNode = MakeNode(est.Root);
             tvEstimate.Items.Add(rootNode);
             SelectNode(rootNode, target);
             UpdateTotal();
@@ -90,7 +90,7 @@ namespace prakt11
 
             ICostItem item = SelectedItem();
             if (item == null)
-                item = facade.Root;
+                item = est.Root;
 
             bool markup = chkMarkup.IsChecked == true;
             int percent = 0;
@@ -103,7 +103,7 @@ namespace prakt11
                 }
             }
 
-            int total = (int)facade.GetTotal(item, markup, percent);
+            int total = (int)est.GetTotal(item, markup, percent);
             txtTotal.Text = "Итого: " + total;
         }
 
@@ -115,7 +115,7 @@ namespace prakt11
                 return;
             }
 
-            facade.AddGroup(SelectedGroup(), txtName.Text);
+            est.AddGroup(SelectedGroup(), txtName.Text);
             UpdateTree();
             txtStatus.Text = "Группа добавлена";
         }
@@ -142,7 +142,7 @@ namespace prakt11
                 return;
             }
 
-            facade.AddItem(SelectedGroup(), txtName.Text, quantity, price);
+            est.AddItem(SelectedGroup(), txtName.Text, quantity, price);
             UpdateTree();
             txtStatus.Text = "Позиция добавлена";
         }
@@ -151,7 +151,7 @@ namespace prakt11
         {
             CostGroup group = target as CostGroup;
             if (group == null)
-                group = facade.Root;
+                group = est.Root;
             return group;
         }
 

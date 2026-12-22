@@ -2,11 +2,11 @@ using System;
 
 namespace prakt11.Models
 {
-    public class EstimateFacade
+    public class EstimateService
     {
         public CostGroup Root { get; set; }
 
-        public EstimateFacade()
+        public EstimateService()
         {
             Root = new CostGroup { Name = "Смета" };
         }
