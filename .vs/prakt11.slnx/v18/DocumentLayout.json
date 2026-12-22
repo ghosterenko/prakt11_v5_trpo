@@ -3,16 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DEC58146-9032-CAC3-0F53-23E66B53F0E1}|prakt11.csproj|c:\\users\\st310-05\\desktop\\prakt11_v5_trpo\\models\\costgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DEC58146-9032-CAC3-0F53-23E66B53F0E1}|prakt11.csproj|solutionrelative:models\\costgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DEC58146-9032-CAC3-0F53-23E66B53F0E1}|prakt11.csproj|c:\\users\\st310-05\\desktop\\prakt11_v5_trpo\\models\\icostitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEC58146-9032-CAC3-0F53-23E66B53F0E1}|prakt11.csproj|solutionrelative:models\\icostitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEC58146-9032-CAC3-0F53-23E66B53F0E1}|prakt11.csproj|c:\\users\\st310-05\\desktop\\prakt11_v5_trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DEC58146-9032-CAC3-0F53-23E66B53F0E1}|prakt11.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEC58146-9032-CAC3-0F53-23E66B53F0E1}|prakt11.csproj|c:\\users\\st310-05\\desktop\\prakt11_v5_trpo\\models\\markupcostdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEC58146-9032-CAC3-0F53-23E66B53F0E1}|prakt11.csproj|solutionrelative:models\\markupcostdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DEC58146-9032-CAC3-0F53-23E66B53F0E1}|prakt11.csproj|c:\\users\\st310-05\\desktop\\prakt11_v5_trpo\\models\\costitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DEC58146-9032-CAC3-0F53-23E66B53F0E1}|prakt11.csproj|solutionrelative:models\\costitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DEC58146-9032-CAC3-0F53-23E66B53F0E1}|prakt11.csproj|c:\\users\\st310-05\\desktop\\prakt11_v5_trpo\\models\\estimateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DEC58146-9032-CAC3-0F53-23E66B53F0E1}|prakt11.csproj|solutionrelative:models\\estimateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DEC58146-9032-CAC3-0F53-23E66B53F0E1}|prakt11.csproj|c:\\users\\st310-05\\desktop\\prakt11_v5_trpo\\models\\costgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEC58146-9032-CAC3-0F53-23E66B53F0E1}|prakt11.csproj|solutionrelative:models\\costgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEC58146-9032-CAC3-0F53-23E66B53F0E1}|prakt11.csproj|c:\\users\\st310-05\\desktop\\prakt11_v5_trpo\\estimateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEC58146-9032-CAC3-0F53-23E66B53F0E1}|prakt11.csproj|solutionrelative:estimateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,25 +34,52 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CostGroup.cs",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\Models\\CostGroup.cs",
-              "RelativeDocumentMoniker": "Models\\CostGroup.cs",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\Models\\CostGroup.cs",
-              "RelativeToolTip": "Models\\CostGroup.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABLAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T05:21:56.434Z",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-22T05:50:10.114Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "MarkupCostDecorator.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\Models\\MarkupCostDecorator.cs",
+              "RelativeDocumentMoniker": "Models\\MarkupCostDecorator.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\Models\\MarkupCostDecorator.cs",
+              "RelativeToolTip": "Models\\MarkupCostDecorator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T05:49:55.504Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ICostItem.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\Models\\ICostItem.cs",
+              "RelativeDocumentMoniker": "Models\\ICostItem.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\Models\\ICostItem.cs",
+              "RelativeToolTip": "Models\\ICostItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T05:49:53.489Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "CostItem.cs",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\Models\\CostItem.cs",
               "RelativeDocumentMoniker": "Models\\CostItem.cs",
@@ -48,21 +87,35 @@
               "RelativeToolTip": "Models\\CostItem.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T05:17:39.228Z",
+              "WhenOpened": "2026-12-22T05:49:36.957Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "EstimateService.cs",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\Models\\EstimateService.cs",
-              "RelativeDocumentMoniker": "Models\\EstimateService.cs",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\Models\\EstimateService.cs",
-              "RelativeToolTip": "Models\\EstimateService.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAgwBIAAAAgAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "CostGroup.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\Models\\CostGroup.cs",
+              "RelativeDocumentMoniker": "Models\\CostGroup.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\Models\\CostGroup.cs",
+              "RelativeToolTip": "Models\\CostGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T05:13:37.468Z",
+              "WhenOpened": "2026-12-22T05:49:33.02Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EstimateService.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\EstimateService.cs",
+              "RelativeDocumentMoniker": "EstimateService.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\EstimateService.cs",
+              "RelativeToolTip": "EstimateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T05:49:23.332Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
