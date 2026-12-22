@@ -5,6 +5,6 @@ namespace prakt11.Models
     public interface ICostItem
     {
         string Name { get; }
-        decimal Total { get; }
+        int Total { get; }
     }
 }

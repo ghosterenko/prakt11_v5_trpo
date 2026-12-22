@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\files\\prakt11\\prakt11\\prakt11.csproj": {}
+    "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\prakt11.csproj": {}
   },
   "projects": {
-    "C:\\files\\prakt11\\prakt11\\prakt11.csproj": {
+    "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\prakt11.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\files\\prakt11\\prakt11\\prakt11.csproj",
+        "projectUniqueName": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\prakt11.csproj",
         "projectName": "prakt11",
-        "projectPath": "C:\\files\\prakt11\\prakt11\\prakt11.csproj",
-        "packagesPath": "C:\\Users\\senya\\.nuget\\packages\\",
-        "outputPath": "C:\\files\\prakt11\\prakt11\\obj\\",
+        "projectPath": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\prakt11.csproj",
+        "packagesPath": "C:\\Users\\st310-05\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\st310-05\\Desktop\\prakt11_v5_trpo\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\senya\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\st310-05\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -25,7 +25,7 @@
           "net10.0-windows"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Packages": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {

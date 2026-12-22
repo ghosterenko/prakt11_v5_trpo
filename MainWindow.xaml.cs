@@ -14,10 +14,10 @@ namespace prakt11
             InitializeComponent();
             txtPercent.TextChanged += MarkupChanged;
             target = facade.Root;
-            RefreshTree();
+            UpdateTree();
         }
 
-        void RefreshTree()
+        void UpdateTree()
         {
             tvEstimate.Items.Clear();
             TreeViewItem rootNode = MakeNode(facade.Root);
@@ -93,17 +93,17 @@ namespace prakt11
                 item = facade.Root;
 
             bool markup = chkMarkup.IsChecked == true;
-            decimal percent = 0;
+            int percent = 0;
             if (markup)
             {
-                if (!decimal.TryParse(txtPercent.Text, out percent))
+                if (!int.TryParse(txtPercent.Text, out percent))
                 {
                     txtStatus.Text = "Неверный процент надбавки";
                     return;
                 }
             }
 
-            decimal total = facade.GetTotal(item, markup, percent);
+            int total = (int)facade.GetTotal(item, markup, percent);
             txtTotal.Text = "Итого: " + total;
         }
 
@@ -116,7 +116,7 @@ namespace prakt11
             }
 
             facade.AddGroup(SelectedGroup(), txtName.Text);
-            RefreshTree();
+            UpdateTree();
             txtStatus.Text = "Группа добавлена";
         }
 
@@ -135,15 +135,15 @@ namespace prakt11
                 return;
             }
 
-            decimal price;
-            if (!decimal.TryParse(txtPrice.Text, out price) || price < 0)
+            int price;
+            if (!int.TryParse(txtPrice.Text, out price) || price < 0)
             {
                 MessageBox.Show("Цена должна быть неотрицательным числом");
                 return;
             }
 
             facade.AddItem(SelectedGroup(), txtName.Text, quantity, price);
-            RefreshTree();
+            UpdateTree();
             txtStatus.Text = "Позиция добавлена";
         }
 

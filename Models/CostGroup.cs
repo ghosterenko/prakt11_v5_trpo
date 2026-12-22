@@ -7,11 +7,10 @@ namespace prakt11.Models
         public string Name { get; set; }
         public List<ICostItem> Items { get; set; } = new List<ICostItem>();
 
-        public decimal Total
-        {
+        public int Total {
             get
             {
-                decimal sum = 0;
+                int sum = 0;
                 foreach (ICostItem item in Items)
                     sum += item.Total;
                 return sum;

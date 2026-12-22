@@ -20,7 +20,7 @@ namespace prakt11.Models
             return g;
         }
 
-        public CostItem AddItem(CostGroup parent, string name, int quantity, decimal price)
+        public CostItem AddItem(CostGroup parent, string name, int quantity, int price)
         {
             CostItem item = new CostItem { Name = name, Quantity = quantity, Price = price };
             if (parent == null)
@@ -29,7 +29,7 @@ namespace prakt11.Models
             return item;
         }
 
-        public decimal GetTotal(ICostItem item, bool withMarkup, decimal percent)
+        public decimal GetTotal(ICostItem item, bool withMarkup, int percent)
         {
             if (item == null)
                 return 0;
